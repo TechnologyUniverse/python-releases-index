@@ -2,7 +2,7 @@
 
 | Version | Release date | Windows | macOS | Source |
 |--------|--------------|---------|-------|--------|
-| 3.15.0 | — | https://www.python.org/ftp/python/3.15.0/python-3.15.0b3-amd64.exe | https://www.python.org/ftp/python/3.15.0/python-3.15.0b3-macos11.pkg | https://www.python.org/ftp/python/3.15.0/ |
+| 3.15.0 | — | https://www.python.org/ftp/python/3.15.0/python-3.15.0b4-amd64.exe | https://www.python.org/ftp/python/3.15.0/python-3.15.0b4-macos11.pkg | https://www.python.org/ftp/python/3.15.0/ |
 | 3.14.6 | — | https://www.python.org/ftp/python/3.14.6/python-3.14.6-amd64.exe | https://www.python.org/ftp/python/3.14.6/python-3.14.6-macos11.pkg | https://www.python.org/ftp/python/3.14.6/ |
 | 3.14.5 | — | https://www.python.org/ftp/python/3.14.5/python-3.14.5rc1-amd64.exe | https://www.python.org/ftp/python/3.14.5/python-3.14.5rc1_tcltk_903-macos11.pkg | https://www.python.org/ftp/python/3.14.5/ |
 | 3.14.4 | — | https://www.python.org/ftp/python/3.14.4/python-3.14.4-amd64.exe | https://www.python.org/ftp/python/3.14.4/python-3.14.4-macos11.pkg | https://www.python.org/ftp/python/3.14.4/ |
