@@ -2,7 +2,12 @@
 
 | Version | Release date | Windows | macOS | Source |
 |--------|--------------|---------|-------|--------|
-| 3.15.0 | — | https://www.python.org/ftp/python/3.15.0/python-3.15.0rc2-amd64.exe | https://www.python.org/ftp/python/3.15.0/python-3.15.0rc2-macos11.pkg | https://www.python.org/ftp/python/3.15.0/ |
+| 3.16.0 | — | — | https://www.python.org/ftp/python/3.16.0/python-3.16.0a1-macos11.pkg | https://www.python.org/ftp/python/3.16.0/ |
+| 3.15.2 | — | https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe | https://www.python.org/ftp/python/3.15.2/python-3.15.2-macos11.pkg | https://www.python.org/ftp/python/3.15.2/ |
+| 3.15.1 | — | https://www.python.org/ftp/python/3.15.1/python-3.15.1-amd64.exe | https://www.python.org/ftp/python/3.15.1/python-3.15.1-macos11.pkg | https://www.python.org/ftp/python/3.15.1/ |
+| 3.15.0 | — | https://www.python.org/ftp/python/3.15.0/python-3.15.0rc3-amd64.exe | https://www.python.org/ftp/python/3.15.0/python-3.15.0rc3-macos11.pkg | https://www.python.org/ftp/python/3.15.0/ |
+| 3.14.10 | — | https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe | https://www.python.org/ftp/python/3.14.10/python-3.14.10-macos11.pkg | https://www.python.org/ftp/python/3.14.10/ |
+| 3.14.9 | — | https://www.python.org/ftp/python/3.14.9/python-3.14.9-amd64.exe | https://www.python.org/ftp/python/3.14.9/python-3.14.9-macos11.pkg | https://www.python.org/ftp/python/3.14.9/ |
 | 3.14.8 | — | https://www.python.org/ftp/python/3.14.8/python-3.14.8-amd64.exe | https://www.python.org/ftp/python/3.14.8/python-3.14.8-macos11.pkg | https://www.python.org/ftp/python/3.14.8/ |
 | 3.14.7 | — | https://www.python.org/ftp/python/3.14.7/python-3.14.7-amd64.exe | https://www.python.org/ftp/python/3.14.7/python-3.14.7-macos11.pkg | https://www.python.org/ftp/python/3.14.7/ |
 | 3.14.6 | — | https://www.python.org/ftp/python/3.14.6/python-3.14.6-amd64.exe | https://www.python.org/ftp/python/3.14.6/python-3.14.6-macos11.pkg | https://www.python.org/ftp/python/3.14.6/ |
@@ -12,6 +17,8 @@
 | 3.14.2 | — | https://www.python.org/ftp/python/3.14.2/python-3.14.2-amd64.exe | https://www.python.org/ftp/python/3.14.2/python-3.14.2-macos11.pkg | https://www.python.org/ftp/python/3.14.2/ |
 | 3.14.1 | — | https://www.python.org/ftp/python/3.14.1/python-3.14.1-amd64.exe | https://www.python.org/ftp/python/3.14.1/python-3.14.1-macos11.pkg | https://www.python.org/ftp/python/3.14.1/ |
 | 3.14.0 | — | https://www.python.org/ftp/python/3.14.0/python-3.14.0rc3-amd64.exe | https://www.python.org/ftp/python/3.14.0/python-3.14.0rc3-macos11.pkg | https://www.python.org/ftp/python/3.14.0/ |
+| 3.13.18 | — | — | — | https://www.python.org/ftp/python/3.13.18/ |
+| 3.13.17 | — | https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe | https://www.python.org/ftp/python/3.13.17/python-3.13.17-macos11.pkg | https://www.python.org/ftp/python/3.13.17/ |
 | 3.13.16 | — | https://www.python.org/ftp/python/3.13.16/python-3.13.16-amd64.exe | https://www.python.org/ftp/python/3.13.16/python-3.13.16-macos11.pkg | https://www.python.org/ftp/python/3.13.16/ |
 | 3.13.15 | — | https://www.python.org/ftp/python/3.13.15/python-3.13.15-amd64.exe | https://www.python.org/ftp/python/3.13.15/python-3.13.15-macos11.pkg | https://www.python.org/ftp/python/3.13.15/ |
 | 3.13.14 | — | https://www.python.org/ftp/python/3.13.14/python-3.13.14-amd64.exe | https://www.python.org/ftp/python/3.13.14/python-3.13.14-macos11.pkg | https://www.python.org/ftp/python/3.13.14/ |
@@ -29,6 +36,7 @@
 | 3.13.2 | — | https://www.python.org/ftp/python/3.13.2/python-3.13.2-amd64.exe | https://www.python.org/ftp/python/3.13.2/python-3.13.2-macos11.pkg | https://www.python.org/ftp/python/3.13.2/ |
 | 3.13.1 | — | https://www.python.org/ftp/python/3.13.1/python-3.13.1-amd64.exe | https://www.python.org/ftp/python/3.13.1/python-3.13.1-macos11.pkg | https://www.python.org/ftp/python/3.13.1/ |
 | 3.13.0 | — | https://www.python.org/ftp/python/3.13.0/python-3.13.0rc3-amd64.exe | https://www.python.org/ftp/python/3.13.0/python-3.13.0rc3-macos11.pkg | https://www.python.org/ftp/python/3.13.0/ |
+| 3.12.16 | — | — | — | https://www.python.org/ftp/python/3.12.16/ |
 | 3.12.15 | — | — | — | https://www.python.org/ftp/python/3.12.15/ |
 | 3.12.14 | — | — | — | https://www.python.org/ftp/python/3.12.14/ |
 | 3.12.13 | — | — | — | https://www.python.org/ftp/python/3.12.13/ |
@@ -45,6 +53,7 @@
 | 3.12.2 | — | https://www.python.org/ftp/python/3.12.2/python-3.12.2-amd64.exe | https://www.python.org/ftp/python/3.12.2/python-3.12.2-macos11.pkg | https://www.python.org/ftp/python/3.12.2/ |
 | 3.12.1 | — | https://www.python.org/ftp/python/3.12.1/python-3.12.1-amd64.exe | https://www.python.org/ftp/python/3.12.1/python-3.12.1-macos11.pkg | https://www.python.org/ftp/python/3.12.1/ |
 | 3.12.0 | — | https://www.python.org/ftp/python/3.12.0/python-3.12.0rc3-amd64.exe | https://www.python.org/ftp/python/3.12.0/python-3.12.0rc3-macos11.pkg | https://www.python.org/ftp/python/3.12.0/ |
+| 3.11.18 | — | — | — | https://www.python.org/ftp/python/3.11.18/ |
 | 3.11.17 | — | — | — | https://www.python.org/ftp/python/3.11.17/ |
 | 3.11.16 | — | — | — | https://www.python.org/ftp/python/3.11.16/ |
 | 3.11.15 | — | — | — | https://www.python.org/ftp/python/3.11.15/ |
@@ -123,7 +132,7 @@
 | 3.8.12 | — | — | — | https://www.python.org/ftp/python/3.8.12/ |
 | 3.8.11 | — | — | — | https://www.python.org/ftp/python/3.8.11/ |
 | 3.8.10 | — | https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe | https://www.python.org/ftp/python/3.8.10/python-3.8.10-macosx10.9.pkg | https://www.python.org/ftp/python/3.8.10/ |
-| 3.8.9 | — | — | — | https://www.python.org/ftp/python/3.8.9/ |
+| 3.8.9 | — | https://www.python.org/ftp/python/3.8.9/python-3.8.9-amd64.exe | https://www.python.org/ftp/python/3.8.9/python-3.8.9-macosx10.9.pkg | https://www.python.org/ftp/python/3.8.9/ |
 | 3.8.8 | — | https://www.python.org/ftp/python/3.8.8/python-3.8.8rc1-amd64.exe | https://www.python.org/ftp/python/3.8.8/python-3.8.8rc1-macosx10.9.pkg | https://www.python.org/ftp/python/3.8.8/ |
 | 3.8.7 | — | https://www.python.org/ftp/python/3.8.7/python-3.8.7rc1-amd64.exe | https://www.python.org/ftp/python/3.8.7/python-3.8.7rc1-macosx10.9.pkg | https://www.python.org/ftp/python/3.8.7/ |
 | 3.8.6 | — | https://www.python.org/ftp/python/3.8.6/python-3.8.6rc1-amd64.exe | https://www.python.org/ftp/python/3.8.6/python-3.8.6rc1-macosx10.9.pkg | https://www.python.org/ftp/python/3.8.6/ |
