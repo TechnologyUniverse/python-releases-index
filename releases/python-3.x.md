@@ -2,7 +2,7 @@
 
 | Version | Release date | Windows | macOS | Source |
 |--------|--------------|---------|-------|--------|
-| 3.16.0 | — | — | https://www.python.org/ftp/python/3.16.0/python-3.16.0a1-macos11.pkg | https://www.python.org/ftp/python/3.16.0/ |
+| 3.16.0 | — | — | https://www.python.org/ftp/python/3.16.0/python-3.16.0a2-macos11.pkg | https://www.python.org/ftp/python/3.16.0/ |
 | 3.15.2 | — | https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe | https://www.python.org/ftp/python/3.15.2/python-3.15.2-macos11.pkg | https://www.python.org/ftp/python/3.15.2/ |
 | 3.15.1 | — | https://www.python.org/ftp/python/3.15.1/python-3.15.1-amd64.exe | https://www.python.org/ftp/python/3.15.1/python-3.15.1-macos11.pkg | https://www.python.org/ftp/python/3.15.1/ |
 | 3.15.0 | — | https://www.python.org/ftp/python/3.15.0/python-3.15.0rc3-amd64.exe | https://www.python.org/ftp/python/3.15.0/python-3.15.0rc3-macos11.pkg | https://www.python.org/ftp/python/3.15.0/ |
